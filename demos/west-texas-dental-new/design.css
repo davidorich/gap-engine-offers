@@ -1,0 +1,30 @@
+/* Locked design: West Texas Dental Associates. Road-map lettering, farmland from the air, straight edges. */
+:root{--navy:#1e3957;--ink:#14263b;--sky:#8ac1da;--tan:#b4ac99;--sage:#e5eae4;--pad:clamp(18px,4.4vw,56px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:18px/1.55 "Libre Franklin",sans-serif}
+h1,h2,h3{font-family:"National Park",sans-serif;font-weight:700;color:var(--navy);line-height:1.06;margin:0;text-wrap:balance}
+a{color:var(--navy);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.top{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:12px;padding:8px var(--pad);background:#fff}
+.top img{height:58px;width:auto;display:block}
+.top nav{display:none}
+.top nav a{font-weight:600;font-size:17px;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.box{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:700 17px "Libre Franklin",sans-serif;text-decoration:none;cursor:pointer}
+.top .menu{margin-left:auto}
+.book{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:18px;font-family:inherit;cursor:pointer}
+.act{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+.act .tel{font-weight:700;padding:14px 0}
+.hero .say{padding:26px var(--pad) 22px;background:#fff}
+.hero h1{font-size:clamp(2.55rem,4.7vw,3.75rem)}
+.hero p{margin:12px 0 18px}
+.hero svg{display:block;width:100%;height:auto}
+.hero .wide{display:none}
+.promise{background:var(--navy);color:#fff;padding:44px var(--pad) 50px}
+.promise p{margin:0;font:700 clamp(2.1rem,6vw,4.6rem)/1.04 "National Park",sans-serif;border-top:5px solid var(--tan);border-bottom:5px solid var(--tan);padding:.5em 0 .56em;text-wrap:balance}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;grid-template-columns:1fr 1.5fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:3px solid var(--navy)}
+.bar .box,.bar .book{justify-content:center;padding:0 6px;white-space:nowrap}
+@media(max-width:359px){.bar .book,.bar .box{font-size:16px}}
+@media(max-width:899px){body{padding-bottom:78px}}
+@media(min-width:900px){.bar{display:none}.hero{position:relative}.hero .wide{display:block}.hero .phone{display:none}.hero .say{position:absolute;left:0;bottom:0;width:min(600px,46%);padding:38px 36px 34px var(--pad)}.hero p{font-size:20px}}
+@media(min-width:1180px){.top nav{display:flex;gap:26px;margin-left:auto;align-items:center}.top nav a{white-space:nowrap}.top .menu,.top .call{display:none}}
