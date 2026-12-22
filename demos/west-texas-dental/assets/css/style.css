@@ -209,3 +209,4 @@ ul.tick li{margin:.35em 0}
 @media(min-width:640px){.d-groups{grid-template-columns:1fr 1fr}}
 @media(min-width:900px){.d-groups{grid-template-columns:repeat(4,1fr)}.d-row{grid-template-columns:1fr 1fr}.d-care{grid-template-columns:5fr 7fr}
 .d-book{display:grid;grid-template-columns:1fr 1fr;max-width:1160px;margin:0 auto}.d-book .band{background:none}.d-book .cols{grid-template-columns:1fr}}
+.d-opt summary{cursor:pointer;font-weight:700;color:#1b5a86;padding:12px 0;min-height:44px}.d-opt>div{margin:0 0 12px}
