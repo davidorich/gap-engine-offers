@@ -28,3 +28,14 @@ a{color:var(--navy);text-underline-offset:4px}
 @media(max-width:899px){body{padding-bottom:78px}}
 @media(min-width:900px){.bar{display:none}.hero{position:relative}.hero .wide{display:block}.hero .phone{display:none}.hero .say{position:absolute;left:0;bottom:0;width:min(600px,46%);padding:38px 36px 34px var(--pad)}.hero p{font-size:20px}}
 @media(min-width:1180px){.top nav{display:flex;gap:26px;margin-left:auto;align-items:center}.top nav a{white-space:nowrap}.top .menu,.top .call{display:none}}
+/* Demo photos (scripts/demo_photos.py). Not part of the client build. */
+.dp{position:relative;margin:0;overflow:hidden;background:#c9cdd1}
+.dp img{display:block;width:100%;height:100%;object-fit:cover}
+.dp figcaption{position:absolute;left:0;bottom:0;background:#111;color:#fff;font-size:15px;line-height:1.3;font-weight:600;padding:7px 12px}
+.dp-card{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:#e9ebec;color:#222;font-weight:700;font-size:1.3rem}
+.dp-under .dp{margin-top:26px;aspect-ratio:4/3;max-width:560px}.dp-under .dp.tall{aspect-ratio:4/5;max-width:420px}
+.dp-row{width:min(1240px,100% - 40px);margin:0 auto;padding:clamp(20px,3vw,40px) 0;display:grid;gap:20px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.dp-row .dp{aspect-ratio:4/3}.dp-row[style*="--n:1"] .dp{aspect-ratio:21/9}
+.dp-who b{display:block;margin-top:12px;font-size:1.2rem}
+@media(max-width:700px){.dp-row{grid-template-columns:1fr}.dp-row.dp-who{grid-template-columns:1fr 1fr;gap:14px}.dp-who .dp figcaption{font-size:13px;padding:5px 8px}.dp-row[style*="--n:1"] .dp{aspect-ratio:4/3}}
+.dp-under .dp{margin-bottom:8px}.dp-who{width:100%;padding-bottom:0}.dp-who .dp{aspect-ratio:4/5}.dp-row{width:100%;padding-left:var(--pad);padding-right:var(--pad)}.sec .dp-row{padding-left:0;padding-right:0}
