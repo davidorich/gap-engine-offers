@@ -1,4 +1,4 @@
-// Preview cart. On the real store, the platform's own cart and checkout replace this file.
+// Preview cart. On the real store, the platform takes over the cart and checkout.
 (()=>{const P={jalapeno:['Jalapeño Cucumber',9],forged:['Forged in Fire',10],garlic:['Garlic Death Grip',10],lord:['Lord of Heat',10]};
 let c={};try{c=JSON.parse(localStorage.getItem('hhcart'))||{}}catch(e){}
 const d=document.querySelector('.cart'),box=d.querySelector('[data-lines]'),n=()=>Object.values(c).reduce((a,b)=>a+b,0);
